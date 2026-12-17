@@ -27,3 +27,5 @@ python3 sanity.py       # quick check of each design against the oracle
 The world and proposal generators are seeded, so decisions are deterministic. Latency figures depend on the hardware: the paper's figures were measured on a 2-vCPU cloud virtual machine with Python 3.13.
 
 Refer to Published Book: https://www.amazon.com/dp/B0HW2T5JQP
+
+© 2026 PRATEEK DUTTA. This work is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).
