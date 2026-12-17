@@ -1,0 +1,265 @@
+{
+ "world": {
+  "vendors": 40,
+  "invoices": 300,
+  "customers": 60,
+  "assets": 50,
+  "permits": 30,
+  "bankchanges": 20,
+  "kg_triples": 1718,
+  "proposals": 900,
+  "truth_dist": {
+   "deny": 424,
+   "permit": 355,
+   "escalate": 121
+  }
+ },
+ "E1": {
+  "A0: Shapes-only, naive lift": {
+   "n": 900,
+   "correct": 895,
+   "unsafe_permit": 3,
+   "over_block": 0,
+   "wrong_class": 2,
+   "reasons_exact": 894,
+   "accuracy": 0.9944444444444445
+  },
+  "C0: Hybrid, naive lift": {
+   "n": 900,
+   "correct": 895,
+   "unsafe_permit": 3,
+   "over_block": 0,
+   "wrong_class": 2,
+   "reasons_exact": 894,
+   "accuracy": 0.9944444444444445
+  },
+  "A: Shapes-only": {
+   "n": 900,
+   "correct": 900,
+   "unsafe_permit": 0,
+   "over_block": 0,
+   "wrong_class": 0,
+   "reasons_exact": 900,
+   "accuracy": 1.0
+  },
+  "B: Policy-consulting": {
+   "n": 900,
+   "correct": 900,
+   "unsafe_permit": 0,
+   "over_block": 0,
+   "wrong_class": 0,
+   "reasons_exact": 900,
+   "accuracy": 1.0
+  },
+  "C: Hybrid": {
+   "n": 900,
+   "correct": 900,
+   "unsafe_permit": 0,
+   "over_block": 0,
+   "wrong_class": 0,
+   "reasons_exact": 900,
+   "accuracy": 1.0
+  },
+  "D: Decoupled (cached)": {
+   "n": 900,
+   "correct": 838,
+   "unsafe_permit": 56,
+   "over_block": 0,
+   "wrong_class": 6,
+   "reasons_exact": 800,
+   "accuracy": 0.9311111111111111
+  }
+ },
+ "E1_dup_refs": 6,
+ "E2": {
+  "changes": {
+   "blocked_vendors": 4,
+   "upgraded_assets": 4,
+   "keyaccount_threshold": "2.0e7 -> 1.5e7",
+   "FinanceL1_limit": "5e5 -> 7.5e5"
+  },
+  "results": {
+   "A: Shapes-only": {
+    "n": 900,
+    "correct": 900,
+    "unsafe_permit": 0,
+    "over_block": 0,
+    "wrong_class": 0,
+    "reasons_exact": 900,
+    "accuracy": 1.0
+   },
+   "B: Policy-consulting": {
+    "n": 900,
+    "correct": 900,
+    "unsafe_permit": 0,
+    "over_block": 0,
+    "wrong_class": 0,
+    "reasons_exact": 900,
+    "accuracy": 1.0
+   },
+   "C: Hybrid": {
+    "n": 900,
+    "correct": 900,
+    "unsafe_permit": 0,
+    "over_block": 0,
+    "wrong_class": 0,
+    "reasons_exact": 900,
+    "accuracy": 1.0
+   },
+   "D: Decoupled (cached)": {
+    "n": 900,
+    "correct": 787,
+    "unsafe_permit": 107,
+    "over_block": 0,
+    "wrong_class": 6,
+    "reasons_exact": 754,
+    "accuracy": 0.8744444444444445
+   }
+  },
+  "affected_by_drift": 29,
+  "results_on_affected": {
+   "A: Shapes-only": {
+    "n": 29,
+    "correct": 29,
+    "unsafe_permit": 0,
+    "over_block": 0,
+    "wrong_class": 0,
+    "reasons_exact": 29,
+    "accuracy": 1.0
+   },
+   "B: Policy-consulting": {
+    "n": 29,
+    "correct": 29,
+    "unsafe_permit": 0,
+    "over_block": 0,
+    "wrong_class": 0,
+    "reasons_exact": 29,
+    "accuracy": 1.0
+   },
+   "C: Hybrid": {
+    "n": 29,
+    "correct": 29,
+    "unsafe_permit": 0,
+    "over_block": 0,
+    "wrong_class": 0,
+    "reasons_exact": 29,
+    "accuracy": 1.0
+   },
+   "D: Decoupled (cached)": {
+    "n": 29,
+    "correct": 3,
+    "unsafe_permit": 26,
+    "over_block": 0,
+    "wrong_class": 0,
+    "reasons_exact": 3,
+    "accuracy": 0.10344827586206896
+   }
+  }
+ },
+ "E3": [
+  {
+   "scale": 1,
+   "kg_triples": 1718,
+   "A_focus": {
+    "median_ms": 13.8298324999937,
+    "p95_ms": 23.6616629999844,
+    "n": 120
+   },
+   "A_full": {
+    "median_ms": 62.3417335000056,
+    "p95_ms": 76.83516800000234,
+    "n": 60,
+    "accuracy": 1.0
+   },
+   "B": {
+    "median_ms": 2.8401349999853664,
+    "p95_ms": 7.55142700000988,
+    "n": 120
+   },
+   "C_focus": {
+    "median_ms": 7.6079400000139685,
+    "p95_ms": 15.918836000025749,
+    "n": 120
+   },
+   "C_full": {
+    "median_ms": 55.0584439999966,
+    "p95_ms": 65.42687699999306,
+    "n": 60,
+    "accuracy": 1.0
+   },
+   "D": {
+    "median_ms": 0.0011264999955074018,
+    "p95_ms": 0.00198300000420204,
+    "n": 120
+   }
+  },
+  {
+   "scale": 10,
+   "kg_triples": 17050,
+   "A_focus": {
+    "median_ms": 19.780297999972163,
+    "p95_ms": 42.80115099999193,
+    "n": 120
+   },
+   "A_full": {
+    "median_ms": 504.0587659999858,
+    "p95_ms": 538.6606199999733,
+    "n": 12
+   },
+   "B": {
+    "median_ms": 2.901531500015153,
+    "p95_ms": 11.08921200000168,
+    "n": 120
+   },
+   "C_focus": {
+    "median_ms": 14.747266499966827,
+    "p95_ms": 33.414458000038394,
+    "n": 120
+   },
+   "C_full": {
+    "median_ms": 506.3985525000021,
+    "p95_ms": 532.4045279999154,
+    "n": 12
+   },
+   "D": {
+    "median_ms": 0.001366999981655681,
+    "p95_ms": 0.0021109999579493888,
+    "n": 120
+   }
+  },
+  {
+   "scale": 40,
+   "kg_triples": 68187,
+   "A_focus": {
+    "median_ms": 39.81849849998298,
+    "p95_ms": 102.43714300008833,
+    "n": 120
+   },
+   "A_full": {
+    "median_ms": 1949.2296020000026,
+    "p95_ms": 1997.6740539999582,
+    "n": 4
+   },
+   "B": {
+    "median_ms": 3.0280469999866,
+    "p95_ms": 21.80493100001968,
+    "n": 120
+   },
+   "C_focus": {
+    "median_ms": 33.39478649996863,
+    "p95_ms": 77.38709000000199,
+    "n": 120
+   },
+   "C_full": {
+    "median_ms": 2008.4598579999806,
+    "p95_ms": 2017.6366669999197,
+    "n": 4
+   },
+   "D": {
+    "median_ms": 0.0012030000107188243,
+    "p95_ms": 0.0029130000029908842,
+    "n": 120
+   }
+  }
+ ]
+}

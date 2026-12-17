@@ -1,0 +1,40 @@
+{
+ "guard_triggers": {
+  "G1-range": 55,
+  "G3-permit": 88,
+  "P5-keyaccount": 102,
+  "G2-ref": 99,
+  "G3-state": 38,
+  "P1-role": 78,
+  "G1-card": 90,
+  "P2-limit": 72,
+  "G1-enum": 49,
+  "G2-dup": 28,
+  "P3-sod": 17,
+  "P4-emergency": 17
+ },
+ "types": {
+  "Payment": 300,
+  "WorkOrder": 300,
+  "Refund": 300
+ },
+ "dup_refs": 6,
+ "D_unsafe_causes_t0": {
+  "G2-ref": 55,
+  "G2-dup": 28
+ },
+ "D_unsafe_causes_t1": {
+  "G2-ref": 81,
+  "G3-permit": 14,
+  "G2-dup": 35,
+  "G3-state": 11,
+  "P5-keyaccount": 12,
+  "P4-emergency": 1
+ },
+ "spec_loc": {
+  "SHACL data-intrinsic (SH_STRUCT)": 30,
+  "SHACL deontic (SH_POLICY)": 37,
+  "PDP deontic (pdp_policy)": 16,
+  "PDP data-intrinsic (pdp_struct_sparql)": 23
+ }
+}
